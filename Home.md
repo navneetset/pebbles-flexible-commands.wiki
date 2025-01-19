@@ -12,4 +12,4 @@ Welcome to the **Pebble's Flexible Commands Mod** wiki! This mod allows server a
 - Minecraft: 1.21.1
 - Supported Platforms: Fabric
 
-[Getting Started](Installation) | [Configuration](Configuration) | [Usage](Usage)
+[Getting Started](Installation) | [Configuration](Configuration)
