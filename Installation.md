@@ -6,7 +6,7 @@
 - Fabric Language Kotlin
 
 ## Steps
-1. Download the **Flexible Commands Mod** from the Modrinth page.
+1. Download the **Flexible Commands Mod** from the [Modrinth](https://modrinth.com/mod/pebbles-flexible-commands) page.
 2. Place the `.jar` file into your `mods` folder.
 3. Start the server to generate configuration files.
 4. Edit the configuration files as needed.
