@@ -84,7 +84,7 @@ Commands are stored in `config/pebbles-flexible-commands`. Each command is defin
 
 ## **Info Commands Configuration**
 
-Info commands are simple text commands that display a predefined message. These are stored in `config/pebbles-flexible-info-commands`.
+Info commands are simple text commands that display a predefined message. These are stored in `config/pebbles-flexible-commands/info-commands`.
 
 ### **Info Command Structure**
 
