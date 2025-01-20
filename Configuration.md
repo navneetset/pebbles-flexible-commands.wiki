@@ -2,6 +2,8 @@
 
 The **Flexible Commands Mod** uses JSON files for configuration, making it easy for server admins to create and manage dynamic commands and info commands.
 
+For quick configuration, feel free to use my [**WebEditor**](https://fce.sethi.tech/)!
+
 ---
 
 ## **Commands Configuration**
