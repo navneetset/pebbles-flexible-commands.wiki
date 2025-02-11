@@ -18,7 +18,7 @@ Commands are stored in `config/pebbles-flexible-commands`. Each command is defin
 | `baseCommand`  | The base command to execute.                                               |
 | `permission`   | The permission required to use the command.                                |
 | `runAs`        | Specifies if the command runs as the player (`player`) or console (`console`). |
-| `template`     | The template string for the command. `{}` placeholders are replaced dynamically. |
+| `template`     | The template string for the command. `{}` placeholders are replaced dynamically. Supports `{executor}` to refer to the player executing the command. |
 | `arguments`    | List of arguments for the command.                                         |
 | `customLogic`  | Map of keys to custom logic definitions (optional).                        |
 
