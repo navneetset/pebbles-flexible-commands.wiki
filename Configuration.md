@@ -160,6 +160,8 @@ Selects a random string from a predefined list.
 ---
 
 ## **FAQs**
+### Q: How do I execute command with the player name it in?
+A: You can use {executor} placeholder for it.
 
 ### Q: How do I add new commands?
 A: Create a new JSON file in the respective folder (`alias-commands` or `info-commands`). Use the provided examples as templates.
