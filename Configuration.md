@@ -18,6 +18,8 @@ Commands are stored in `config/pebbles-flexible-commands`. Each command is defin
 | `baseCommand`  | The base command to execute.                                               |
 | `permission`   | The permission required to use the command.                                |
 | `runAs`        | Specifies if the command runs as the player (`player`) or console (`console`). |
+| `cooldownSeconds` | The cooldown period in seconds before a player can use the command again (default: 0). |
+| `cooldownMessage` | The message shown when a command is on cooldown. Supports `{remaining}` placeholder for seconds left. |
 | `template`     | The template string for the command. `{}` placeholders are replaced dynamically. Supports `{executor}` to refer to the player executing the command. |
 | `arguments`    | List of arguments for the command.                                         |
 | `customLogic`  | Map of keys to custom logic definitions (optional).                        |
@@ -41,6 +43,8 @@ Commands are stored in `config/pebbles-flexible-commands`. Each command is defin
   "baseCommand": "pokegiveother",
   "permission": "flexiblecommands.command.givepoke",
   "runAs": "console",
+  "cooldownSeconds": 300,
+  "cooldownMessage": "<red>You must wait {remaining} seconds before using this command again!",
   "template": "{baseCommand} {player} {pokemon} shiny={shiny} galarian={galarian} speed_iv={custom:ivs:0} attack_iv={custom:ivs:1}",
   "arguments": [
     { "name": "player", "type": "player" },
@@ -165,6 +169,9 @@ A: You can use {executor} placeholder for it.
 
 ### Q: How do I add new commands?
 A: Create a new JSON file in the respective folder (`alias-commands` or `info-commands`). Use the provided examples as templates.
+
+### Q: How do I set up command cooldowns?
+A: Use the `cooldownSeconds` property to set a cooldown period in seconds, and `cooldownMessage` to customize the message shown when a command is on cooldown. The `{remaining}` placeholder will be replaced with the seconds left.
 
 ### Q: What happens if the JSON is invalid?
 A: The mod will skip invalid files and log an error in the console.
